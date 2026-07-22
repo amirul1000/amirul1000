@@ -1,3 +1,4 @@
+<img src="https://github.com/amirul1000/test_laravel/blob/main/WhatsApp%20Image%202026-07-21%20at%2020.05.58.jpeg">
 - 👋 Hi, I’m @amirul1000  Amirul Momenin (Programmer,System Analyst & Software Application Architect)
 - 👀 I’m interested in ...Laravel-Vue, CodeIgniter, WordPress Plugin,PHP,MySQL,CSS,JS,Appery.io
 - 🌱 I’m currently learning ...AI,Neural Network,Machine Learning,Deep Leraning,Data Science etc
