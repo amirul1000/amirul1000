@@ -3,7 +3,7 @@
 - 👀 I’m interested in ...Laravel-Vue, CodeIgniter, WordPress Plugin,PHP,MySQL,CSS,JS,Appery.io
 - 🌱 I’m currently learning ...AI,Neural Network,Machine Learning,Deep Leraning,Data Science etc
 - 💞️ I’m looking to collaborate on ...Appery.io,CodeIgniter,Laravel,Django,Angular,Mobile App Developer
-- 📫 How to reach me ...Phone : +8801618505996   E-mail:patainc@gmail.com
+- 📫 How to reach me ...Phone : +8801618505996 Whatsapp:+8801326887438  E-mail:patainc@gmail.com
 
 
 <!---
